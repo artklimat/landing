@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 366 62" fill="none" stroke="#7b3906" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="31" cy="31" r="15"/>
+    <path d="M31 2v8m0 42v8M2 31h8m42 0h8M10.5 10.5l5.7 5.7m29.6 29.6 5.7 5.7m-41 0 5.7-5.7m29.6-29.6 5.7-5.7"/>
+    <path stroke-width="1.3" d="M84 31h47m100 0h48"/>
+    <g transform="translate(181 31)" stroke-width="1.9">
+        <path id="branch" d="M0-27V27M-7-23l7 6 7-6M-7 23l7-6 7 6"/>
+        <use href="#branch" transform="rotate(60)"/>
+        <use href="#branch" transform="rotate(120)"/>
+    </g>
+    <path d="M308 22h28a7 7 0 1 0-7-8m-27 17h55a7.5 7.5 0 1 0-7.5-8M308 40h35a7 7 0 1 1-6.5 9.5"/>
+</svg>
